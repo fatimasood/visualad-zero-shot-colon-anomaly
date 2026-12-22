@@ -19,8 +19,9 @@ I propose the **Multi-Prototype Cross-Layer Context-Aware Refinement Head (MPT-C
 3. **Prototype-Guided Patch Modulation:** Cosine-similarity gating emphasizing anomalous patch regions.
 4. **Depthwise Spatial Context Convolution:** `3×3` depthwise conv over the `37×37` ViT patch grid to suppress specular noise and improve polyp boundary continuity.
 5. **Learnable Cross-Layer Gated Fusion:** Softmax-learned weights across ViT layers `[6, 12, 18, 24]`.
-6. **Gaussian Boundary Calibration:** `sigma = 8` smoothing for medical mask continuity.
+6. **Gaussian Boundary Calibration:** `sigma = 8` smoothing for medical mask continuity
 
+<img width="4770" height="2820" alt="figure2_mptcar_architecture" src="https://github.com/user-attachments/assets/3d65b8bd-5059-49b4-824d-504ea29f8a59" />
 ---
 
 ## Datasets
