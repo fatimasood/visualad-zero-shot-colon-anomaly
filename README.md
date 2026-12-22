@@ -58,12 +58,3 @@ I propose the **Multi-Prototype Cross-Layer Context-Aware Refinement Head (MPT-C
 | Hardware | NVIDIA Tesla T4 (16 GB VRAM) |
 
 ---
-
-## Repository Structure
-
-```text
-.
-├── notebook/                  # Exported Kaggle/Colab notebook
-├── figures/                   # Architecture and result figures
-├── report/                    # Final project report (DOCX/PDF)
-└── README.md
